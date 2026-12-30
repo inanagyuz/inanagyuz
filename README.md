@@ -19,4 +19,4 @@ I'm an independent developer from Türkiye. I build websites, mobile apps and cu
 
 ## Support my work
 
-If my open source work helps you, you can support it on [GitHub Sponsors](https://github.com/sponsors/inanagyuz).
+If my open source work helps you, you can support it on [GitHub Sponsors](https://github.com/sponsors/inanagyuz) or [Buy Me a Coffee](https://buymeacoffee.com/inanagyuz).
